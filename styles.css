@@ -1,8 +1,38 @@
-
-a[href^="https"] {
-  color: red;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8e1;
+    padding: 30px;
+    color: #333;
 }
 
-ul + p {
-  font-size: 24px;
+h1 {
+    color: red;
+}
+
+h2 {
+    color: darkred;
+}
+
+.intro {
+    color: #444;
+}
+
+.blue {
+    color: blue;
+}
+
+.green {
+    color: green;
+}
+
+.purple {
+    color: purple;
+}
+
+.orange {
+    color: orange;
+}
+
+.highlight-red {
+    color: red;
 }
