@@ -1,38 +1,39 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: #fff8e1;
-    padding: 30px;
-    color: #333;
+  margin: 0;
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
 }
 
 h1 {
-    color: red;
+  padding: 10px;
 }
 
-h2 {
-    color: darkred;
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 100px;
 }
 
-.intro {
-    color: #444;
+.box {
+  width: 150px;
+  height: 150px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+  color: black;
 }
 
-.blue {
-    color: blue;
+.red {
+  background-color: red;
+  border: 5px solid white;
 }
 
 .green {
-    color: green;
-}
-
-.purple {
-    color: purple;
-}
-
-.orange {
-    color: orange;
-}
-
-.highlight-red {
-    color: red;
+  background-color: #19c37d;
+  border-radius: 50%;
 }

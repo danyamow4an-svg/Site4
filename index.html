@@ -1,56 +1,19 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Мій герой — Молнія Маккуїн</title>
-<style>
-    body {
-        font-family: Arial, sans-serif;
-        padding: 30px;
-        color: #333;
-    }
-
-    h1 {
-        color: red;
-    }
-
-    p, li {
-        font-size: 18px;
-        line-height: 1.5;
-    }
-
-    .blue { color: blue; }
-    .green { color: green; }
-    .purple { color: purple; }
-    .orange { color: orange; }
-</style>
+  <meta charset="UTF-8">
+  <title>Boxes</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-<h1>Молнія Маккуїн</h1>
+  <h1>ТЕСТ ДЗ</h1>
 
-<p>Мій улюблений герой Молнія Маккуїн завжди веселий і швидкий. Мені подобається.</p>
-
-<ul>
-    <li>Швидкий</li>
-    <li>Веселий</li>
-    <li>Любить пригоди</li>
-</ul>
-
-<p>Мені подобається цей герой, бо він нагадує мені, що завжди потрібно вірити у себе.</p>
-
-<script>
-// Скрипт для розфарбування слова "Маккуїн" червоним
-document.addEventListener("DOMContentLoaded", function() {
-    // Вибираємо всі абзаци
-    const paragraphs = document.querySelectorAll("p");
-
-    paragraphs.forEach(p => {
-        // Замінюємо слово Маккуїн на span з класом red
-        p.innerHTML = p.innerHTML.replace(/Маккуїн/g, '<span style="color:red;">Маккуїн</span>');
-    });
-});
-</script>
+  <div class="container">
+    <div class="box red">ТЕСТ ДЗ</div>
+    <div class="box green">ТЕСТ ДЗ</div>
+  </div>
 
 </body>
 </html>
